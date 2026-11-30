@@ -3,4 +3,4 @@
 
 ## WEEK 1
 30 November 2026
-
+DATA TYPES: int, char, float, long, double
