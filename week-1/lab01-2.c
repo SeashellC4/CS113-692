@@ -8,7 +8,7 @@ int main()
 {
   float radius = 1.5;
   //-------------------
-  float volume = (4.0 / 3.0) * PI * (radius * radius * radius);
+  float volume = (4.0 / 3.0) * PI * radius * radius * radius;
 
   printf("The volume of this sphere is %.2f\n", volume);
 
