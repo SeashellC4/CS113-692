@@ -6,19 +6,37 @@
 
 DATA TYPES: int, char, float, long, double
 
-How to push git commit into repo
+Largest data type is unsigned long long
+
+How to push git commit into repo: git add > git commit -m "..." > git push origin main
 
 ## WEEK 2
 7 December 2026
 
 fgets(variable, buffer, stdin); : Get input from keyboard (stdin : standard input)
 
-atoi(variable) : Change into integer
+atoi(line) : Change line into integer
 
-atof(variable) : Change into double
+atof(line) : Change line into double
 
-getchar(); : Get one char from input
+getchar(); : Get ONLY one letter from input
+
+C does not have True/False like python
+
+True : Anything not 0
+
+False : 0, 0.0, '\0'
 
 && : AND
 
 || : OR
+
+if : if(condition){}
+
+else : else(condition){}
+
+elif : if(condition){}else if(condition){}
+
+while loop : while(condition){}
+
+for loop : for(start, stop, step){}
