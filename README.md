@@ -40,3 +40,5 @@ elif : if(condition){}else if(condition){}
 while loop : while(condition){}
 
 for loop : for(start, stop, step){}
+
+## WEEK 3
