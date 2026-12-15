@@ -42,3 +42,21 @@ while loop : while(condition){}
 for loop : for(start, stop, step){}
 
 ## WEEK 3
+
+Functions
+
+- int funcname(argument){
+
+    code
+    return
+
+    }
+
+Return types : int void
+
+Void is a special return type for not returning any values
+
+Return can be above the last line inside the function
+
+It is not recommended to use global variable inside a function
+
