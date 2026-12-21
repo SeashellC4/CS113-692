@@ -13,7 +13,7 @@ How to push git commit into repo: git add > git commit -m "..." > git push origi
 ## WEEK 2
 7 December 2026
 
-fgets(variable, buffer, stdin); : Get input from keyboard (stdin : standard input)
+fgets(variable, buffer, stdin); : Get input from keyboard //stdin : standard input
 
 atoi(line) : Change line into integer
 
@@ -48,6 +48,7 @@ Functions
 - int funcname(argument){
 
     code
+
     return
 
     }
@@ -60,3 +61,16 @@ Return can be above the last line inside the function
 
 It is not recommended to use global variable inside a function
 
+## WEEK 4
+
+Array
+
+int x[5] = {70, 85, 99, 60, 50}
+
+int d[] = {1, 2, 3} // size of d is 3
+
+C has no out of range index
+
+Charray : char name[100] = "Hello"
+
+Reference address : &x // x is the name of a variable
